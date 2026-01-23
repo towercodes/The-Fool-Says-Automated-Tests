@@ -1,0 +1,24 @@
+THE FOOL SAYS
+Purpose: The purpose of this program is to automate QA tests for https://thefoolsays.wordpress.com. These tests will be essential during regression testing to save time on the team having to manually re-test the same workflows several times.
+
+Technologies used:
+Python, Selenium, pytest, and unicodedata.
+
+File structure
+classes/
+    contact.py
+    static.py
+conftest.py
+Read Me.txt
+test_contact.py
+test_links.py
+test_subscribe.py
+
+Future versions
+Validation: Future versions will improve validation methods to allow for testing negative and other scenarios.
+Subscribe confirmation: Future versions will have more robust assertions for confirming if the subscribe automation passes or not.
+Edge cases: Future versions will aim to include more edge case tests, such as maximum amount of characters allowed in an input field, etc.
+Logging: To make logging and investigations more efficient when tests fail, future versions will have better methods for logging results.
+Security tests: Future versions will include tests for security concerns, such as injection attacks.
+
+Contact: towermutasa@gmail.com.
